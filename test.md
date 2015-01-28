@@ -1,3 +1,5 @@
-just to see where this ends up in the repo when I pull it
+##### problems to sort out unless we use git just as a hub inbetween local installations of software that are able to properly display the content
 
-also: let's hope sub directories work
+* git wikis do not handle sub directories
+* git wikis do not display ^foo^ as superscript
+* git wikis do not employ MathJax
